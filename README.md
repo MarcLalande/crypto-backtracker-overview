@@ -85,3 +85,7 @@ The grid bot is configured per simulation run:
 | MultAmount  | Margin scaling multiplier across orders          |
 
 Presets are saved and reloaded from the dashboard — 50+ strategy configs accumulated over testing.
+
+<img width="3718" height="1732" alt="image" src="https://github.com/user-attachments/assets/16ec98c0-5446-4145-814c-597e9c9e4d9d" />
+
+
